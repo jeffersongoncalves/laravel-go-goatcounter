@@ -2,6 +2,10 @@
 
 # Laravel Go GoatCounter
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-goatcounter?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-goatcounter/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-goatcounter/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-goatcounter/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-goatcounter?style=flat-square)](LICENSE.md)
+
 [GoatCounter script](https://www.goatcounter.com) for [Laravel for Go](https://go.laravel.com), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-goatcounter](https://github.com/jeffersongoncalves/laravel-goatcounter). The settings live in the same `settings` rows (group `goatcounter`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
